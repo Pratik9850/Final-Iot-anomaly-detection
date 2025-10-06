@@ -1,0 +1,27 @@
+{
+  "name": "iot-anomaly-detection-dashboard",
+  "version": "1.0.0",
+  "description": "A comprehensive real-time IoT network anomaly detection dashboard.",
+  "private": true,
+  "scripts": {
+    "start": "serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.20.0",
+    "@tensorflow/tfjs": "^4.20.0",
+    "crypto-js": "^4.2.0",
+    "lucide-react": "^0.544.0",
+    "plotly.js-dist-min": "^3.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.2",
+    "recharts": "^3.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "serve": "^14.2.3",
+    "typescript": "^5.5.3"
+  }
+}

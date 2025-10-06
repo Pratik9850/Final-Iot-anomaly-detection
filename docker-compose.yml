@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  iot-anomaly-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: iot-dashboard-prod
+    ports:
+      # Expose container's port 80 on host's port 8080
+      - "8080:80"
+    restart: unless-stopped
+    # For production, consider adding network configs and external logging drivers
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,5 @@
+{
+  "name": "IoT Anomaly Detection Dashboard",
+  "description": "A comprehensive real-time IoT network anomaly detection dashboard. This application provides a sophisticated user interface to simulate data collection, model training, real-time monitoring, and deployment of machine learning models for identifying network anomalies.",
+  "requestFramePermissions": []
+}
